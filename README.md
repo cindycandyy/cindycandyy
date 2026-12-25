@@ -1,17 +1,25 @@
-<div align="center">
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="header" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:BD93F9,100:FF79C6&height=200&section=header&text=&animation=twinkling" width="100%" />
+<p align="center">
+  <img src="assets/cat.jpg" width="200" alt="cat coding" />
+</p>
 
-<img src="assets/cat.jpg" width="220" alt="cat coding" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=90&pause=1000&color=BD93F9&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Hi+I'm+Cindy+Revalia" alt="Cindy Revalia" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Hi+I'm+Cindy+Revalia;Software+Engineering+Student+%40+ITS;Full-Stack+%7C+Mobile+%7C+Applied+AI" alt="Typing animation" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=60&pause=1800&color=FF79C6&center=true&vCenter=true&width=600&height=30&lines=Software+Engineering+Student+%40+ITS;Full-Stack+%7C+Mobile+%7C+Applied+AI" alt="Role" />
+</p>
 
-<a href="https://cindyrevalia-portofolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge" /></a>
-<a href="https://www.linkedin.com/in/cindyrevalia/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/cinn.vlia/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:cindy.revalia10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-</div>
+<p align="center">
+  <a href="https://cindyrevalia-portofolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/cindyrevalia/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/cinn.vlia/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:cindy.revalia10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 <br/>
 
@@ -75,14 +83,12 @@
 <td colspan="2" valign="top" align="center">
 
 ### Contributions
-<img src="https://ghchart.rshah.org/ff79c6/cindycandyy" alt="Contribution graph" />
+<img src="https://raw.githubusercontent.com/cindycandyy/cindycandyy/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF79C6,100:BD93F9&height=120&section=footer&animation=twinkling" width="100%" />
-
-</div>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="footer" />
+</p>
