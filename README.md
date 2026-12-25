@@ -1,16 +1,102 @@
-# 💫 About Me:
-Hi, I'm Cindy Revalia 👋<br><br>💻 Software Engineering Student @ ITS  <br>🎨 Full-Stack & Mobile Development <br><br><br>
+<div align="center">
 
+<img src="assets/cat.jpg" width="220" alt="cat coding" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/cinn.vlia/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/cindyrevalia/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cindy.revalia10@gmail.com) 
+# Hi, I'm Cindy Revalia 👋
+### Software Engineering Student @ ITS
+**Full-Stack Web • Native Mobile • Applied AI (LLM & RAG)**
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+<a href="https://cindyrevalia-portofolio.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-0f172a?style=for-the-badge" /></a>
+<a href="https://www.linkedin.com/in/cindyrevalia/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.instagram.com/cinn.vlia/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="mailto:cindy.revalia10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=cindycandyy&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=cindycandyy&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=cindycandyy&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 What I Do
+- **Full-Stack**: Next.js, React, Node.js, Laravel, Prisma
+- **Mobile**: native Android (Kotlin), Flutter
+- **Applied AI**: LLM & RAG in production apps
+- **UI/UX**: Figma prototypes → responsive code
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 Currently
+- 🏢 **Software Engineer Intern**, PT Petrokimia Kayaku SBU (Aug – Dec 2026): PHP, Laravel, MySQL, Docker
+- 🎓 **Assistant & Admin**, ITS Algorithms & Programming Lab (2026)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛠️ Tech Stack
+**Languages:** JavaScript · TypeScript · Python · Kotlin · Java · C# · PHP · Dart
+
+**Frontend:** Next.js · React · Vite · Tailwind · Flutter · Figma
+
+**Backend & Data:** Node.js · Laravel · .NET · Prisma · PostgreSQL · MySQL · Supabase
+
+**Tools:** Git · GitHub · Docker · Playwright
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 📊 Top Languages
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=cindycandyy&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+
+### 📈 GitHub Stats
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=cindycandyy&theme=dracula&hide_border=true&include_all_commits=true&count_private=true" />
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🗂️ Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**arsip-loan-system**](https://github.com/cindycandyy/arsip-loan-system) | Digital archive lending with auto logging & email reminders | Google Sheets, Apps Script |
+| [**capstone-rag**](https://github.com/cindycandyy/capstone-rag) | RAG pipeline for context-aware AI answers | Python |
+| [**tulisify-fullstack**](https://github.com/cindycandyy/tulisify-fullstack) | Full-stack writing platform | TypeScript |
+| [**detect-wood-defect-app**](https://github.com/cindycandyy/detect-wood-defect-app) | Mobile app detecting wood defects via API | Java |
+| [**penerapan-algoritma-kmeans-clustering**](https://github.com/cindycandyy/penerapan-algoritma-kmeans-clustering) | K-Means clustering on real data | Jupyter |
+| [**FP-Strukdat**](https://github.com/cindycandyy/FP-Strukdat) | Mini task manager for Data Structures | C# |
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🔥 Streak
+<img src="https://streak-stats.demolab.com/?user=cindycandyy&theme=dracula&hide_border=true" />
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🏆 Trophies
+<img src="https://github-profile-trophy.vercel.app/?username=cindycandyy&theme=dracula&no-frame=true&row=1&column=4" />
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+*Always learning. Always building.* 🚀
+
+</div>
