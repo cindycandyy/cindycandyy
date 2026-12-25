@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="header" />
+  <img src="assets/header-glow.svg" width="100%" alt="header" />
 </p>
 
 <p align="center">
@@ -49,22 +49,19 @@
 <td width="50%" valign="top">
 
 ### Tech Stack
-**Languages:** JavaScript · TypeScript · Python · Kotlin · Java · C# · PHP · Dart
+**Languages:** JavaScript ● TypeScript ● Python ● Kotlin ● Java ● C# ● PHP ● Dart
 
-**Frontend:** Next.js · React · Vite · Tailwind · Flutter · Figma
+**Frontend:** Next.js ● React ● Vite ● Tailwind ● Flutter ● Figma
 
-**Backend & Data:** Node.js · Laravel · .NET · Prisma · PostgreSQL · MySQL · Supabase
+**Backend & Data:** Node.js ● Laravel ● .NET ● Prisma ● PostgreSQL ● MySQL ● Supabase
 
-**Tools:** Git · GitHub · Docker · Playwright
+**Tools:** Git ● GitHub ● Docker ● Playwright
 
 </td>
 <td width="50%" valign="top" align="center">
 
 ### Top Languages
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cindycandyy&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
-
-### GitHub Stats
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=cindycandyy&theme=dracula&hide_border=true&include_all_commits=true&count_private=true" />
 
 </td>
 </tr>
@@ -90,5 +87,5 @@
 </table>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="footer" />
+  <img src="assets/footer-glow.svg" width="100%" alt="footer" />
 </p>
