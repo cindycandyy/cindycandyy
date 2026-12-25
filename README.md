@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BD93F9,100:FF79C6&height=160&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:BD93F9,100:FF79C6&height=200&section=header&text=&animation=twinkling" width="100%" />
 
 <img src="assets/cat.jpg" width="220" alt="cat coding" />
 
@@ -71,10 +71,18 @@
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top" align="center">
+
+### Contributions
+<img src="https://ghchart.rshah.org/ff79c6/cindycandyy" alt="Contribution graph" />
+
+</td>
+</tr>
 </table>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF79C6,100:BD93F9&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF79C6,100:BD93F9&height=120&section=footer&animation=twinkling" width="100%" />
 
 </div>
